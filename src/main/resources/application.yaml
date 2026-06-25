@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: todolist
+  datasource:
+    # Use com.mysql.cj.jdbc.Driver for modern MySQL versions (MySQL 6+)
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # Replace 'localhost:3306' and 'your_database' with your actual server details
+    url: jdbc:mysql://localhost:3306/todolist
+    username: root
+    password: teste
+
+    # Optional: Hibernate and JPA settings if you use Spring Data JPA
+  jpa:
+  hibernate:
+      ddl-auto: update # Options: none, update, validate, create, create-drop
+  show-sql: true # Logs executed SQL queries in your console
+  properties:
+    hibernate:
+      dialect: org.hibernate.dialect.MySQLDialect
+ 

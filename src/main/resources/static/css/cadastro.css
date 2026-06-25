@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    height: 100vh;
+    width: 100vw;
+
+    background-color: #E2EFFF;
+
+    overflow: hidden;
+}
+
+.logo{
+    display: block;
+    height: 40px;
+    width: 165px;
+
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.logo img{
+    height: 40px;
+    width: 165px;
+}
+
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 400px;
+    width: 700px;
+
+    background-color: #fff;
+    box-shadow: 0 3px 10px 4px #00000025;
+
+    border-radius: 30px;
+}
+
+.cad-box{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    margin-left: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title{
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.subtitle{
+    font-size: 0.8rem;
+
+    color: #5B5B5B;
+
+    margin-bottom: 5px;
+}
+
+.form-box form{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-box input{
+    height: 35px;
+    width: 300px;
+
+    border: none;
+    border-radius: 5px;
+
+    margin-bottom: 10px;
+}
+
+.form-box input[type="text"], input[type="password"]{
+    padding: 0 0 0 10px;
+
+    background-color: #E6E6E6;
+    color: #505050;
+}
+
+.form-box input:focus{
+    outline: none;
+}
+
+.form-box input[type="submit"]{
+    width: 135px;
+
+    background-color: #244EFF;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    margin: 20px auto 0 auto;
+
+    transition: all 0.3s ease;
+}
+
+.form-box input[type="submit"]:hover{
+    background-color: #1e42d1;
+}
+
+.title-login, .subtitle-login{
+    color: #fff;
+}
+
+.title-login{
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+.subtitle-login{
+    font-size: 0.8rem;
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.login-box{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    margin-right: 50%;
+    padding: 20px;
+
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+
+    background-color: #244EFF;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao{
+    height: 35px;
+    width: 135px;
+    font-size: 0.9em;
+    font-weight: 700;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.botao:hover{
+    background-color: #fff;
+    color: #244EFF;
+}

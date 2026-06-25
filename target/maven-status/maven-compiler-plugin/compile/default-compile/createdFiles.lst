@@ -1,0 +1,10 @@
+com\taskflow\todolist\service\TarefaService.class
+com\taskflow\todolist\model\Tarefa.class
+com\taskflow\todolist\repository\TarefaRepository.class
+com\taskflow\todolist\model\Usuario.class
+com\taskflow\todolist\controller\UsuarioController.class
+com\taskflow\todolist\TodolistApplication.class
+com\taskflow\todolist\controller\HomeController.class
+com\taskflow\todolist\controller\TarefaController.class
+com\taskflow\todolist\service\UsuarioService.class
+com\taskflow\todolist\repository\UsuarioRepository.class

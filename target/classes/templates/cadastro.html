@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/images/taskflow_icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/cadastro.css" type="text/css">
+    <title>TaskFlow | Cadastro</title>
+</head>
+<body>
+    <a href="/" class="logo">
+        <img src="/images/taskflow_logo.png" alt="Logo">
+    </a>
+    <div class="container">
+        <div class="cad-box">
+            <h1 class="title">Cadastro</h1>
+            <div class="form-box">
+            <p class="subtitle">Cadastre seus dados pessoais</p>
+                <form th:action="@{/usuarios/salvar}" th:object="${usuarioForm}" method="post">
+                    <input type="hidden" th:field="*{id}">
+                    <input type="text" th:field="*{usuario}" placeholder="Usuário">
+                    <input type="email" th:field="*{email}" placeholder="E-mail">
+                    <input type="password" th:field="*{senha}" placeholder="Senha">
+                    <input type="submit" value="Cadastrar">
+                </form>
+            </div>
+        </div>
+        <div class="login-box">
+            <h1 class="title-login">Olá novamente!</h1>
+            <p class="subtitle-login">Se já possui uma conta, faça login com suas credenciais!</p>
+            <a href="/login" class="botao">Entrar</a>
+        </div>
+    </div>
+</body>
+</html>

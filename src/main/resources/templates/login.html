@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/images/taskflow_icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/login.css" type="text/css">
+    <title>TaskFlow | Login</title>
+</head>
+<body>
+    <a href="/" class="logo">
+        <img src="/images/taskflow_logo.png" alt="Logo">
+    </a>    
+    <div class="container">
+        <div class="login-box">
+            <h1 class="title">Login</h1>
+            <div class="form-box">
+            <p class="subtitle">Entre com suas credenciais</p>
+                <form action="/login" method="post">
+                    <input type="text" placeholder="E-mail" required>
+                    <input type="password" placeholder="Senha" required>
+                    <input type="submit" value="Entrar">
+                </form>
+            </div>
+        </div>
+        <div class="cad-box">
+            <h1 class="title-cad">Bem Vindo(a)!</h1>
+            <p class="subtitle-cad">Cadastre-se com suas informações pessoais para acessar nossas funcionalidades.</p>
+            <a href="/cadastro" class="botao">Cadastrar</a>
+        </div>
+    </div>
+</body>
+</html>
